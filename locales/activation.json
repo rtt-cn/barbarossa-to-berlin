@@ -1,0 +1,132 @@
+{
+	"activation.choose_space": {
+		"params": ["points"],
+		"zh-CN": "选择激活空间（剩余 {points} OPS）。",
+		"en": "Choose an activation space ({points} OPS remaining)."
+	},
+	"activation.log.combat": {
+		"params": [],
+		"zh-CN": "战斗",
+		"en": "Combat"
+	},
+	"activation.log.entrench_failure": {
+		"params": ["space", "die"],
+		"zh-CN": "{space}掘壕检定：{die} → 失败",
+		"en": "{space} entrenchment attempt: {die} → failure"
+	},
+	"activation.log.entrench_success": {
+		"params": ["space", "die", "level"],
+		"zh-CN": "{space}掘壕检定：{die} → 成功，堑壕等级{level}",
+		"en": "{space} entrenchment attempt: {die} → success, trench level {level}"
+	},
+	"activation.log.move": {
+		"params": [],
+		"zh-CN": "移动",
+		"en": "Move"
+	},
+	"activation.log.move_from": {
+		"params": ["origin"],
+		"zh-CN": "从 {origin} 移动",
+		"en": "Moved from {origin}"
+	},
+	"activation.log.move_group": {
+		"params": ["pieces", "destination"],
+		"zh-CN": "{pieces} -> {destination}",
+		"en": "{pieces} -> {destination}"
+	},
+	"activation.log.move_piece": {
+		"params": ["piece", "destination"],
+		"zh-CN": "{piece} → {destination}",
+		"en": "{piece} → {destination}"
+	},
+	"activation.log.space": {
+		"params": ["space"],
+		"zh-CN": "{space}",
+		"en": "{space}"
+	},
+	"activation.log.space_cost": {
+		"params": ["space", "cost"],
+		"zh-CN": "{space}（{cost} OPS）",
+		"en": "{space} ({cost} OPS)"
+	},
+	"activation.log.sr": {
+		"params": [],
+		"zh-CN": "战略调整",
+		"en": "Strategic Redeployment"
+	},
+	"activation.log.sr_move": {
+		"params": ["piece", "origin", "destination"],
+		"zh-CN": "{piece}：{origin} → {destination}",
+		"en": "{piece}: {origin} → {destination}"
+	},
+	"activation.entrench.none": {
+		"params": [],
+		"zh-CN": "没有待结算的掘壕尝试。",
+		"en": "There are no entrenchment attempts to resolve."
+	},
+	"activation.entrench.roll": {
+		"params": ["spaces"],
+		"zh-CN": "为 {spaces} 的掘壕尝试掷骰。",
+		"en": "Roll the entrenchment attempts for {spaces}."
+	},
+	"activation.move.choose_group": {
+		"params": [],
+		"zh-CN": "选择同一空间中一起移动的单位，再选择相邻空间；或完成当前空间，让剩余单位原地不动。",
+		"en": "Choose units in the same space to move together, then choose an adjacent space; or finish this space and leave its remaining units in place."
+	},
+	"activation.move.group_distance": {
+		"params": ["distance"],
+		"zh-CN": "移动组已走 {distance} 格。",
+		"en": "The moving group has moved {distance} spaces."
+	},
+	"activation.move.units": {
+		"params": [],
+		"zh-CN": "选择单位移动。",
+		"en": "Choose units to move."
+	},
+	"activation.move.complete": {
+		"params": [],
+		"zh-CN": "移动完成。",
+		"en": "Movement complete."
+	},
+	"activation.confirm_end_activation": {
+		"params": [],
+		"zh-CN": "仍有 OPS 未使用！\n确定结束激活吗？",
+		"en": "You still have OPS left to spend!\nDo you still want to finish activation?"
+	},
+	"activation.confirm_end_move": {
+		"params": [],
+		"zh-CN": "仍有单位可以移动或掘壕！\n确定结束移动吗？",
+		"en": "You still have units eligible to move or entrench!\nDo you still want to end movement?"
+	},
+	"activation.confirm_leave_space": {
+		"params": [],
+		"zh-CN": "当前空间仍有单位可以移动或掘壕！\n确定原地不动吗？",
+		"en": "Units in this space can still move or entrench!\nDo you still want to leave them in place?"
+	},
+	"activation.sr.choose_piece": {
+		"params": ["points"],
+		"zh-CN": "选择战略调整单位（剩余 {points} SR）。",
+		"en": "Choose a Strategic Redeployment unit ({points} SR remaining)."
+	},
+	"activation.sr.destination": {
+		"params": [],
+		"zh-CN": "选择战略调整目的地。",
+		"en": "Choose a Strategic Redeployment destination."
+	},
+	"activation.sr.stalin_destination": {
+		"params": [],
+		"zh-CN": "选择斯大林战略调整目的地。",
+		"en": "Choose Stalin's Strategic Redeployment destination."
+	},
+	"activation.confirm_end_ops": {
+		"params": [],
+		"zh-CN": "仍有 OPS 未使用！\n确定结束行动吗？",
+		"en": "You still have OPS left to spend!\nDo you still want to end the action?"
+	},
+	"activation.confirm_end_sr": {
+		"params": [],
+		"zh-CN": "仍有 SR 未使用！\n确定结束行动吗？",
+		"en": "You still have SR left to spend!\nDo you still want to end the action?"
+	}
+}
